@@ -1,0 +1,13 @@
+Gym member clustering
+Members: 330
+Training members: 231
+Test members: 99
+Chosen k: 4
+Baseline test spread: 600.73
+V1 test spread: 149.98
+Credit clusters: [0]
+Baseline monthly net: $-1,200.00
+V1 monthly net: $185.00
+Monthly improvement: $1,385.00
+New member segment: New occasional visitors
+New member receives credit: True
